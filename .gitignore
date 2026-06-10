@@ -1,0 +1,18 @@
+# Caches do Python
+__pycache__/
+*.py[cod]
+
+# Pytest
+.pytest_cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Save do jogo (gerado em runtime; o jogo recria/zera se faltar)
+high_score.json
+
+# Sistema / editor
+.DS_Store
+.vscode/
+.idea/
