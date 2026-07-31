@@ -1,12 +1,9 @@
 import os
 import sys
 
-# Drivers "dummy": permitem rodar pygame sem janela nem placa de som
-# (essencial para testes headless e CI). Precisa vir antes de importar pygame.
 os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
 os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 
-# Garante que os módulos do jogo (settings.py, game_stats.py, ...) sejam importáveis.
 sys.path.insert(0, os.path.dirname(__file__))
 
 import types

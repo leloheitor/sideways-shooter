@@ -18,7 +18,6 @@ def test_reset_stats_zera_pontuacao_e_nivel(stub_game):
 
 
 def test_recorde_carregado_do_arquivo(stub_game, monkeypatch, tmp_path):
-    # Aponta o GameStats para uma pasta temporária com um recorde conhecido.
     import game_stats
     monkeypatch.setattr(game_stats, "ASSETS_DIR", tmp_path)
     (tmp_path / "high_score.json").write_text(json.dumps(1234))
@@ -29,7 +28,6 @@ def test_recorde_carregado_do_arquivo(stub_game, monkeypatch, tmp_path):
 
 
 def test_recorde_zero_quando_arquivo_nao_existe(stub_game, monkeypatch, tmp_path):
-    # Pasta temporária vazia -> não deve crashar; recorde começa em 0.
     import game_stats
     monkeypatch.setattr(game_stats, "ASSETS_DIR", tmp_path)
 

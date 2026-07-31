@@ -2,7 +2,6 @@
 
 
 def test_superbullet_derivado_do_bullet(settings):
-    # O super tiro é definido em função do tiro normal.
     assert settings.superbullet_width == settings.bullet_width * 5
     assert settings.superbullet_height == settings.bullet_height * 5
     assert settings.superbullet_speed == settings.bullet_speed * 3
